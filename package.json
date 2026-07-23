@@ -1,0 +1,16 @@
+{
+  "name": "web-calculator-app",
+  "version": "1.0.0",
+  "description": "Web calculator app consuming ado-github-integration-lab from Azure Artifacts",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node scripts/serve.js",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "dependencies": {
+    "ado-github-integration-lab": "0.1.376550"
+  },
+  "author": "Ken-ichirou.Wada@yokogawa.com",
+  "license": "MIT"
+}
