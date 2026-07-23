@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="calculator" role="application" aria-label="電卓">
+    <div class="display" aria-live="polite" aria-atomic="true">
+      <div class="expression" id="expression"></div>
+      <div class="result" id="result">0</div>
+    </div>
+    <div class="buttons" role="group" aria-label="電卓ボタン">
+      <button class="btn btn-clear" data-action="clear" aria-label="クリア">C</button>
+      <button class="btn btn-operator" data-action="sign" aria-label="符号反転">±</button>
+      <button class="btn btn-operator" data-action="percent" aria-label="パーセント">%</button>
+      <button class="btn btn-operator" data-action="operator" data-value="/" aria-label="割る">÷</button>
+
+      <button class="btn btn-number" data-action="number" data-value="7">7</button>
+      <button class="btn btn-number" data-action="number" data-value="8">8</button>
+      <button class="btn btn-number" data-action="number" data-value="9">9</button>
+      <button class="btn btn-operator" data-action="operator" data-value="*" aria-label="掛ける">×</button>
+
+      <button class="btn btn-number" data-action="number" data-value="4">4</button>
+      <button class="btn btn-number" data-action="number" data-value="5">5</button>
+      <button class="btn btn-number" data-action="number" data-value="6">6</button>
+      <button class="btn btn-operator" data-action="operator" data-value="-" aria-label="引く">−</button>
+
+      <button class="btn btn-number" data-action="number" data-value="1">1</button>
+      <button class="btn btn-number" data-action="number" data-value="2">2</button>
+      <button class="btn btn-number" data-action="number" data-value="3">3</button>
+      <button class="btn btn-operator" data-action="operator" data-value="+" aria-label="足す">+</button>
+
+      <button class="btn btn-number btn-zero" data-action="number" data-value="0">0</button>
+      <button class="btn btn-number" data-action="decimal" data-value=".">.</button>
+      <button class="btn btn-equals" data-action="equals" aria-label="イコール">=</button>
+    </div>
+  </div>
+  <script src="calculator.js"></script>
+</body>
+</html>
